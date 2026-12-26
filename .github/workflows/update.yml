@@ -1,0 +1,36 @@
+name: Update FocusTube RSS Feed
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch YouTube RSS feeds and filter distractions
+        run: python3 update_feed.py
+
+      - name: Commit updated videos.json if changed
+        run: |
+          if git diff --quiet videos.json; then
+            echo "No changes to videos.json"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add videos.json
+            git commit -m "Auto-update videos.json via YouTube RSS"
+            git push
+          fi
