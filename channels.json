@@ -1,0 +1,42 @@
+{
+  "max_per_channel": 10,
+  "max_total_videos": 120,
+  "blocked_keywords": [
+    "ألعاب", "العاب", "قيمينق", "ببجي", "ماينكرافت", "فورتنايت",
+    "gaming", "game", "gameplay", "prank", "مقلب", "مقالب",
+    "تحدي", "تحديات", "ترفيه", "ردة فعل", "reaction", "meme",
+    "ميمز", "كوميديا", "أغنية", "كليب", "shorts", "شورتس", "#shorts"
+  ],
+  "channels": [
+    {
+      "name": "إذاعة ثمانية (@thmanyahPodcasts)",
+      "channel_id": "UCwjLh640nGXSGa9iHRS31ag",
+      "category": "بودكاست"
+    },
+    {
+      "name": "ثمانية (@thmanyah)",
+      "channel_id": "UCQPalfEYxVLs8nEB4LutApQ",
+      "category": "بودكاست"
+    },
+    {
+      "name": "قناة الجزيرة",
+      "channel_id": "UCfiwzLy-8yKzIbsmZTzxDgw",
+      "category": "أخبار"
+    },
+    {
+      "name": "الجزيرة مباشر",
+      "channel_id": "UCCv1Pd24oPErw5S7zJWltnQ",
+      "category": "أخبار"
+    },
+    {
+      "name": "د. عمر القاسمي شرح القانون المدني (@omarlawomarlawomar)",
+      "channel_id": "UCp7jx8SdEgL74zr2ZxbuD4A",
+      "category": "قانون"
+    },
+    {
+      "name": "تبسيط القانون المدني",
+      "channel_id": "UCwr5iGF_wYpxkCbtp40Eg2Q",
+      "category": "قانون"
+    }
+  ]
+}
